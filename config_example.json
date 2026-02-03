@@ -1,0 +1,35 @@
+{
+    "_comment": "코레일 취소표 자동 예약 설정 파일",
+
+    "korail_id": "회원번호 또는 이메일 또는 전화번호",
+    "korail_pw": "비밀번호",
+
+    "dep": "서울",
+    "arr": "부산",
+    "date": "20260215",
+
+    "time": "060000",
+    "time_from": "070000",
+    "time_to": "120000",
+
+    "train_type": "KTX",
+
+    "train_numbers": [],
+
+    "passengers": {
+        "adult": 1,
+        "child": 0,
+        "senior": 0,
+        "toddler": 0
+    },
+
+    "reserve_option": "GENERAL_FIRST",
+
+    "interval": 3,
+    "max_attempts": 0,
+
+    "telegram": {
+        "token": "",
+        "chat_id": ""
+    }
+}
