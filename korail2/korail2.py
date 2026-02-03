@@ -16,8 +16,20 @@ from datetime import datetime, timedelta
 from six import with_metaclass
 from pprint import pprint
 from datetime import timezone
-from Crypto.Util.Padding import pad
-from Crypto.Cipher import AES
+
+# pycryptodome 또는 pycryptodomex 호환
+try:
+    from Crypto.Util.Padding import pad
+    from Crypto.Cipher import AES
+except ImportError:
+    try:
+        from Cryptodome.Util.Padding import pad
+        from Cryptodome.Cipher import AES
+    except ImportError:
+        raise ImportError(
+            "pycryptodome이 필요합니다. 다음 명령어로 설치하세요:\n"
+            "  pip install pycryptodome"
+        )
 
 try:
     # noinspection PyPackageRequirements
